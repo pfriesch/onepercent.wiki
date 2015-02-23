@@ -21,7 +21,7 @@
 * jobID:  Unique Job ID
 * error: Error message
 
-`{"jobID":"<jobIDAsHash>","jobResult":{"errorMessage":"<message>", "errorCode":<Code>}`
+`{"jobID":"<jobIDAsHash>","jobResult":{"errorMessage":"<message>", "errorCode":<Code>}}`
 
 Error Codes | Description
 ------------|--------------
