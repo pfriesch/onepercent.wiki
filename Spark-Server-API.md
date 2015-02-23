@@ -2,7 +2,7 @@
 ### JobSignature
 `{"jobID":"<jobIDAsHash>","name":"<name>","params":["<value>","<value>",...],"time":"<yyyy-mm-dd hh:mm:ss>"}`
 * jobID: Unique Job ID
-* job: Identifier for the Job
+* name: Identifier for the Job
 * params: Parameter for this Job
 * time: The timestamp of the initiation of this Job
 
